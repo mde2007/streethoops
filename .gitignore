@@ -9,3 +9,19 @@ media/
 staticfiles/
 .idea/
 .vscode/
+
+# Python environments
+backend/sh_env312/
+backend/sh_env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Environment
+.env
